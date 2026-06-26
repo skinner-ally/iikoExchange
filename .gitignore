@@ -1,0 +1,17 @@
+# Eclipse / 1C:EDT
+.metadata/
+*.log
+*.lck
+telemetry.*
+trace.log
+
+# System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp
+*~
+*.tmp
+*.swp
+*.swo
