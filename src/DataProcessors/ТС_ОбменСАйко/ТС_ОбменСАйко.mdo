@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c09de439-7f6f-475e-8d67-37fea57799f5">
+  <producedTypes>
+    <objectType typeId="4ee09c39-d57c-4caa-aff7-5ac89754e096" valueTypeId="da7a5a11-1672-4300-88cb-e30d3760555d"/>
+    <managerType typeId="24612224-5be0-4f11-8dfa-d2b4ed4ba1a4" valueTypeId="f22fbfad-6c44-4fcc-9fdd-6c13564171dd"/>
+  </producedTypes>
+  <name>ТС_ОбменСАйко</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обмен с айко</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:DataProcessor>
