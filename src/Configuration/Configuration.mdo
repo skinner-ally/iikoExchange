@@ -40,4 +40,5 @@
     <languageCode>ru</languageCode>
   </languages>
   <roles>Role.ТС_ОсновнаяРоль</roles>
+  <dataProcessors>DataProcessor.ТС_ОбменСАйко</dataProcessors>
 </mdclass:Configuration>
