@@ -10,4 +10,23 @@
     <value>Обмен с айко</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ТС_ОбменСАйко.Form.Форма</defaultForm>
+  <forms uuid="27576101-d1c2-4de8-9ab1-945d124fe692">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="57b6ad96-f5de-4366-8cd4-4e32d97bff33">
+    <name>ФормаСопоставленияНоменклатуры</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма сопоставления номенклатуры</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
 </mdclass:DataProcessor>

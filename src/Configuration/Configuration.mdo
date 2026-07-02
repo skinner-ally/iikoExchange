@@ -39,6 +39,15 @@
     </extension>
     <languageCode>ru</languageCode>
   </languages>
+  <subsystems>Subsystem.ТС_IIKO</subsystems>
   <roles>Role.ТС_ОсновнаяРоль</roles>
+  <commonModules>CommonModule.ТС_ВспомогательныеФункцииПовтИсп</commonModules>
+  <commonModules>CommonModule.ТС_ПолучениеДанных</commonModules>
+  <commonModules>CommonModule.ТС_ВспомогательныеФункции</commonModules>
+  <commonModules>CommonModule.ТС_ОбработкаДанных</commonModules>
+  <commonModules>CommonModule.ТС_СозданиеДокументов</commonModules>
+  <commonModules>CommonModule.ТС_СопоставлениеДанных</commonModules>
+  <commonModules>CommonModule.ТС_ВыгрузкаДанных</commonModules>
+  <commonModules>CommonModule.ТС_ОбменСервер</commonModules>
   <dataProcessors>DataProcessor.ТС_ОбменСАйко</dataProcessors>
 </mdclass:Configuration>

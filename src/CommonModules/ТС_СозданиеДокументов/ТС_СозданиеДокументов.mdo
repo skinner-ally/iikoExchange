@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2c984978-1024-43ba-82e8-6cb3a66ecd72">
+  <name>ТС_СозданиеДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Создание документов</value>
+  </synonym>
+  <server>true</server>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>
