@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="49ef71bf-38e7-4f9e-8fa7-1b51678fdf7c" extendedConfigurationObject="e9878089-011c-4608-902f-a358fcc73d96">
+  <producedTypes>
+    <refType typeId="ccb1c3c0-4981-4dfa-9239-e96f94d150ca" valueTypeId="9e27b9fa-1490-40f4-8715-c303c85eb701"/>
+    <listType typeId="a089ac02-a157-4f9b-b92c-711c9d2a11d9" valueTypeId="bad8579c-1784-4dcf-acec-b3a36068ed1d"/>
+    <managerType typeId="efb75a10-178b-441a-85a1-21543e7fd662" valueTypeId="58b0c657-f6c8-4faa-b03c-d970f2e76af7"/>
+  </producedTypes>
+  <name>ЮридическоеФизическоеЛицо</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <useStandardCommands>true</useStandardCommands>
+  <enumValues uuid="548fbd83-f881-49e1-9481-c6e07c28c349" extendedConfigurationObject="e3ea3f3b-568c-408a-bb78-fa4a49f84317">
+    <name>ФизическоеЛицо</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="105f632d-69a6-4a6d-9f89-b11ffc48a1d1" extendedConfigurationObject="1312f787-af91-4e9f-bb79-f968d50d327d">
+    <name>ЮридическоеЛицо</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

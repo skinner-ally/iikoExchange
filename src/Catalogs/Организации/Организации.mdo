@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="71e46c60-b603-4e77-86c0-f9424046cd1b" extendedConfigurationObject="fd0c3124-91f5-4c1e-bbc0-f2163e61ff2a">
+  <producedTypes>
+    <objectType typeId="d0277449-842f-4c3f-bb9a-2a2f10b27713" valueTypeId="bbcdd2d2-bdd0-4057-a236-61ec12cef0c3"/>
+    <refType typeId="8125ede0-14c3-4aed-ae6c-5f45197f8db2" valueTypeId="cc1124d1-2dae-443f-a4b1-22401121dc13"/>
+    <selectionType typeId="9940ee77-02bb-4926-adc2-46307e32d7a7" valueTypeId="b540feac-47eb-46b3-9072-30b540b64f4f"/>
+    <listType typeId="8468ada2-57ec-4248-993a-96be1e92660f" valueTypeId="d26ccaf8-c21e-4c54-82cd-5c4446339f53"/>
+    <managerType typeId="ef6662c2-6294-42f3-bb74-059fbc86141a" valueTypeId="f143b519-f811-4e37-abff-f6dc7f1406a8"/>
+  </producedTypes>
+  <name>Организации</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <useStandardCommands>true</useStandardCommands>
+  <checkUnique>true</checkUnique>
+</mdclass:Catalog>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3ee34e15-56c8-45c5-adc9-a9c6dc83364e">
+  <producedTypes>
+    <refType typeId="9860ef13-b228-4260-9b85-0a5cc67a28b7" valueTypeId="c20f60c4-66ab-407e-be22-7bd68ded3afb"/>
+    <listType typeId="8f11e47b-328e-4a18-8ec5-58735ac62489" valueTypeId="3adb3ec7-5767-45af-a28a-bd20df0f0bcf"/>
+    <managerType typeId="531b960d-c307-4e61-9e32-3144cdb5c8a1" valueTypeId="007de918-5b88-4f12-93b3-a27636ff81e4"/>
+  </producedTypes>
+  <name>ТС_СтатусыПлатежногоПоручения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы платежного поручения</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="d2722125-84d4-49f4-8189-475292ec0310">
+    <name>Драфт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Драфт</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b84ec48c-5181-42c2-9833-4979390e6640">
+    <name>НаПодписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>На подписи</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="bd4b2613-c82e-4008-aa7e-17b68773bc97">
+    <name>КОплате</name>
+    <synonym>
+      <key>ru</key>
+      <value>К оплате</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d789e09e-e914-4e4f-8db2-9d8faa912cf9">
+    <name>Оплачено</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оплачено</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

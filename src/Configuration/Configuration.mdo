@@ -39,6 +39,46 @@
     </extension>
     <languageCode>ru</languageCode>
   </languages>
+  <styleItems>StyleItem.ЦветБаннераБежевый</styleItems>
+  <styleItems>StyleItem.ЦветФонаНекорректногоЗначенияБИП</styleItems>
+  <styleItems>StyleItem.ЦветОшибкиБанковскогоСчета</styleItems>
+  <styleItems>StyleItem.ДосьеВторостепеннаяНадписьЦвет</styleItems>
+  <styleItems>StyleItem.ЦветШрифтаКомментарияКСостоянию</styleItems>
+  <commonPictures>CommonPicture.ДлительнаяОперация48</commonPictures>
+  <commonPictures>CommonPicture.ПредыдущийБаннер</commonPictures>
+  <commonPictures>CommonPicture.СледующийБаннер</commonPictures>
+  <commonPictures>CommonPicture.ЗаполнитьФорму</commonPictures>
+  <commonPictures>CommonPicture.Отчеты</commonPictures>
+  <commonPictures>CommonPicture.СтрелкаВлево</commonPictures>
+  <commonPictures>CommonPicture.ДокументЗагруженИзБанка</commonPictures>
+  <commonPictures>CommonPicture.Скрепка</commonPictures>
+  <commonPictures>CommonPicture.ОчиститьЗначение</commonPictures>
+  <commonPictures>CommonPicture.ДлительнаяОперация32БЭД</commonPictures>
+  <commonPictures>CommonPicture.ПодменюГоризонтальноеСОтступомФинансы</commonPictures>
+  <commonPictures>CommonPicture.СостоянияДокумента</commonPictures>
+  <commonPictures>CommonPicture.ДлительнаяОперация16</commonPictures>
   <roles>Role.ТС_ОсновнаяРоль</roles>
+  <definedTypes>DefinedType.НомерДокументаОплаты</definedTypes>
+  <constants>Constant.ТС_ИспользоватьКастомныйПлатежныйКалендарь</constants>
+  <catalogs>Catalog.Контрагенты</catalogs>
+  <catalogs>Catalog.ФизическиеЛица</catalogs>
+  <catalogs>Catalog.ВидыНалоговИПлатежейВБюджет</catalogs>
+  <catalogs>Catalog.БанковскиеСчета</catalogs>
+  <catalogs>Catalog.ДоговорыКонтрагентов</catalogs>
+  <catalogs>Catalog.Организации</catalogs>
+  <catalogs>Catalog.НаправленияДеятельности</catalogs>
+  <catalogs>Catalog.СтатьиДвиженияДенежныхСредств</catalogs>
+  <catalogs>Catalog.Пользователи</catalogs>
+  <documents>Document.ПлатежноеПоручение</documents>
+  <documents>Document.СписаниеСРасчетногоСчета</documents>
+  <documents>Document.ВыплатыСамозанятым</documents>
+  <documents>Document.ИсполнительныйЛист</documents>
+  <documents>Document.НачислениеДивидендов</documents>
+  <enums>Enum.ТС_СтатусыПлатежногоПоручения</enums>
+  <enums>Enum.ЮридическоеФизическоеЛицо</enums>
+  <enums>Enum.СостоянияБанковскихДокументов</enums>
+  <enums>Enum.ВидыОперацийСписаниеДенежныхСредств</enums>
+  <enums>Enum.ВидыПлатежейВГосБюджет</enums>
+  <enums>Enum.СтавкиНДС</enums>
   <dataProcessors>DataProcessor.ТС_ОбменСАйко</dataProcessors>
 </mdclass:Configuration>

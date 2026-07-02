@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="18d8fb9a-152f-458f-b88f-a2729826fcff" extendedConfigurationObject="bffeceba-fe82-4593-9d34-edc03d99fa44">
+  <producedTypes>
+    <objectType typeId="8ce3a805-3629-47c7-9fac-e1f72a391145" valueTypeId="f13b372b-0657-495f-a1fe-403771e36968"/>
+    <refType typeId="ef6ee898-ee68-4fc1-a270-54a9df173039" valueTypeId="cdd37986-45df-467b-a8ee-909607697713"/>
+    <selectionType typeId="bf6457e2-56e1-42b3-8cb6-f8f97e711386" valueTypeId="9b2650e3-6204-4c99-a2ce-ea879d5adfa2"/>
+    <listType typeId="9592122d-66bb-49f3-a2b5-c5a6bf352f30" valueTypeId="5ae603dc-72da-42ad-9bd6-5463d4b574b2"/>
+    <managerType typeId="11877bdc-a4b3-4712-a6d6-63502cd73a93" valueTypeId="43007392-d603-49c9-a6b1-35582d6e6ce3"/>
+  </producedTypes>
+  <name>Пользователи</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:Catalog>

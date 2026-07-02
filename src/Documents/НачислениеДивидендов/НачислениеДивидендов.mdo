@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="05cbe064-d987-47cd-be03-a7a2e8db8ac8" extendedConfigurationObject="ce7dd70f-b672-4b58-9210-0f9b6d4f2b40">
+  <producedTypes>
+    <objectType typeId="cc1ff280-1dfa-4f85-92a1-9a9a68602497" valueTypeId="0747471e-d093-418a-9a2c-e6f692657fd3"/>
+    <refType typeId="55c7b689-a2f3-41d9-92f5-dc29699cb4f0" valueTypeId="1db9b804-6d07-4a42-b1ef-a17c085b6d24"/>
+    <selectionType typeId="4cc16df8-8f19-4758-aca8-70f2818a02c1" valueTypeId="93b8e527-3b72-4e61-94eb-aafb206af106"/>
+    <listType typeId="6c26f932-1624-4b7b-96d2-c2860d516577" valueTypeId="347a18ec-ec4a-4a83-bd2c-d662a128e3d3"/>
+    <managerType typeId="a543de3d-5a5e-4172-8381-c123b3d189be" valueTypeId="14e98cb2-8215-49c0-946c-bebbea3f8a46"/>
+  </producedTypes>
+  <name>НачислениеДивидендов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:Document>

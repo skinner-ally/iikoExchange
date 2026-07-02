@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="94feb1f5-e35a-4618-acd0-d7aff336806a" extendedConfigurationObject="bb44a57a-ce46-4995-a057-b7b6c4ccc2e5">
+  <producedTypes>
+    <refType typeId="92e218d5-d2b3-4b3c-a5c2-fdb5bff93386" valueTypeId="fd6e18ef-458a-4ba9-9a2a-c8e2a26704aa"/>
+    <listType typeId="4e1fd18c-e6ce-41ce-ade6-0d5db3fd645a" valueTypeId="7fc7d0aa-7236-4d06-926f-8a1ba75bb822"/>
+    <managerType typeId="48515d0f-37b1-4594-a50a-3495a7ef4bcd" valueTypeId="a9ece80b-e5b7-4e31-8e8c-a329447f17e3"/>
+  </producedTypes>
+  <name>СтавкиНДС</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:Enum>
